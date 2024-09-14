@@ -1,5 +1,3 @@
-# attackmacos.sh Wiki
-
 ## Overview
 `attackmacos.sh` is a script designed to fetch and execute various techniques from the attack-macOS repository. It supports multiple methods for downloading scripts and is tailored for macOS environments.
 
