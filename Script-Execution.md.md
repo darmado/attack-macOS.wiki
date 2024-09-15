@@ -1,5 +1,11 @@
 ## Overview
-`attackmacos.sh` is a script designed to fetch and execute various techniques from the attack-macOS repository. It supports multiple methods for downloading scripts and is tailored for macOS environments.
+Attack-macOS techniques can be executed in two ways:
+
+1. **Using `attackmacos.sh`**:  
+   This script fetches and runs techniques using `curl`, `wget`, or `osascript`, piping the downloaded files directly to a shell for execution.
+
+2. **Manual Execution**:  
+   Run individual scripts directly from the repository for more control.
 
 ## Usage
 The basic syntax for using `attackmacos.sh` is as follows:
@@ -14,8 +20,9 @@ The basic syntax for using `attackmacos.sh` is as follows:
 - **`--wget`**: Use `wget` to download the script.
 - **`--osascript`**: Use AppleScript to download the script.
 
+
 ### Available Tactics
-The following tactics are available:
+
 - **Credential_Access**
 - **Discovery**
 - **Initial_Access**
@@ -26,10 +33,13 @@ The following tactics are available:
 - **Credential_Exfiltration**
 - **Impact**
 
-### TTP Arguments
-TTP arguments are unique to each TTP. Use --args=--help to print available TTP arguments."
 
-## Examples
+### TTP Arguments
+TTP arguments are unique to each TTP. 
+Use --args=--help to print available TTP arguments."
+
+
+## Execution Examples
 
 1. **Using curl to fetch a script**:
    ```
