@@ -4,15 +4,15 @@ I Used a blueprint framework that makes it easy for security teams to execute te
 
 The design relies on a strict execution flow and global controls to ensure consistency and adaptability. Every part of the script serves a purpose.
 
-The objective is clear—emulate threat actors using the same tools they’d use and maintain a structure that’s both predictable and flexible for automation. This blueprint isn’t about overcomplicating; it’s about getting the job done right, with precision and clarity.
+## Objective
+To provide a scripting framework that executes the same macoS-specific techniques, tools, and tradecraft attributed to TAs.
 
-## Script Assumptions
-- Global variables are properly set based on user input.
-- Utility functions (`validate_*`, `encode_output`, `encrypt_output`, etc.) are defined elsewhere.
-- `discover_*()` functions handle their own logging within their execution.
+## Assumptions
+- Global variables are like switches wherein  `main()` invokes them to control function call sequence and frequency.
+- Utility functions are like gatekeepers data handlers wherein `main()` uses them to control and manage interoperability between functions and maintain data integrity. 
 
 ## Purpose
-- Orchestrate security checks, process output, and exfiltrate data based on user-defined flags.
+- Orchestrate technique execution, process output, and exfiltrate data based on user-defined flags.
 
 ## Requirements
 - Implement `main()` as a high-level orchestrator.
